@@ -1,169 +1,293 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>VASTRIKA</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Vastrika | Where Tradition Meets Elegance</title>
+
+    <link rel="icon" href="images/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap"
+          rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+
     <script src="js/script.js" defer></script>
 </head>
 
-<body>
+<body id="top">
 
 <!-- HEADER -->
 <header>
-    <h2>VASTRIKA</h2>
+    <nav class="navbar">
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#products">Products</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#contact">Contact</a>
+        <a href="#home" class="logo">Vastrika</a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#products">Collections</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#find-us">Find Us</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <span class="cart-pill">
+                Cart (<span id="cartCount">0</span>)
+            </span>
+
+            <button id="themeToggle" type="button">☾</button>
+
+            <button id="menuToggle" type="button">☰</button>
+        </div>
+
     </nav>
-
-    <p>Cart: <span id="cart">0</span></p>
-
-    <button id="themeButton">Change Theme</button>
 </header>
+
 
 <main>
 
 <!-- HERO SECTION -->
-<section id="home">
-    <h3 id="greeting"></h3>
+<section class="hero" id="home">
 
-    <h1>VASTRIKA</h1>
+    <div class="hero-content">
 
-    <h2>Where Tradition Meets Elegance</h2>
+        <p id="greeting">Welcome to Vastrika</p>
 
-    <p>Discover the beauty of Indian handloom clothing.</p>
+        <h1>Vastrika</h1>
 
-    <a href="#products">Explore Collection</a>
+        <h2>Where Tradition Meets Elegance</h2>
 
-    <br><br>
+        <p>
+            Discover the beauty of Indian handlooms,
+            traditional textiles and timeless ethnic fashion.
+        </p>
 
-    <img src="images/WhatsApp Image 2026-12-09 at 3.12.44 AM.jpeg"
-         alt="Traditional handloom clothing">
+        <a href="#products" class="button">
+            Explore Collections
+        </a>
+
+    </div>
+
 </section>
+
 
 <!-- ABOUT SECTION -->
-<section id="about">
-    <h2>About Us</h2>
+<section class="section" id="about">
 
-    <p>
-        VASTRIKA is an Indian handloom clothing brand.
-        We offer traditional sarees, kurtis and regional
-        textile collections.
+    <h2>Our Story</h2>
+
+    <p class="description">
+        Vastrika celebrates the beauty of Indian textile heritage.
+        Our collections are inspired by traditional handloom sarees,
+        elegant kurtas, Ikat patterns and regional craftsmanship.
+
+        We believe every fabric carries a story and every design
+        represents India's rich cultural heritage.
     </p>
 
-    <h3>Why Choose VASTRIKA?</h3>
+    <h3>Why Choose Vastrika?</h3>
 
     <ul>
-        <li>Traditional designs</li>
-        <li>Handloom fabrics</li>
-        <li>Beautiful patterns</li>
-        <li>Support local artisans</li>
+        <li>Inspired by Indian weaving traditions</li>
+        <li>Elegant designs for every occasion</li>
+        <li>Appreciation for traditional craftsmanship</li>
+        <li>Beautiful styles with a modern touch</li>
     </ul>
 
-    <h3>How to Order?</h3>
+    <h3>How It Works</h3>
 
     <ol>
-        <li>Select your product.</li>
-        <li>Contact us.</li>
-        <li>Confirm your order.</li>
+        <li>Explore your favourite collection.</li>
+        <li>Select your preferred product.</li>
+        <li>Add it to your cart and send an enquiry.</li>
     </ol>
+
 </section>
+
 
 <!-- PRODUCTS SECTION -->
-<section id="products">
-    <h2>Our Products</h2>
+<section class="section products-section" id="products">
 
-    <div id="productList"></div>
+    <h2>Our Collections</h2>
+
+    <p class="description">
+        Discover traditional beauty through our handloom-inspired collections.
+    </p>
+
+    <div class="filters">
+
+        <button class="filter-btn active" data-category="All">
+            All
+        </button>
+
+        <button class="filter-btn" data-category="Sarees">
+            Sarees
+        </button>
+
+        <button class="filter-btn" data-category="Clothing">
+            Clothing
+        </button>
+
+        <button class="filter-btn" data-category="Accessories">
+            Accessories
+        </button>
+
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <p id="cartMessage"></p>
+
 </section>
+
 
 <!-- PRICING SECTION -->
-<section id="pricing">
-    <h2>Price List</h2>
+<section class="section" id="pricing">
+
+    <h2>Our Price List</h2>
 
     <table>
-        <caption>Our Product Prices</caption>
 
-        <tr>
-            <th>Product</th>
-            <th>Price</th>
-        </tr>
+        <caption>Sample Collection Prices</caption>
 
-        <tr>
-            <td>Handloom Saree</td>
-            <td>₹2500</td>
-        </tr>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+            </tr>
+        </thead>
 
-        <tr>
-            <td>Cotton Kurti</td>
-            <td>₹900</td>
-        </tr>
+        <tbody>
 
-        <tr>
-            <td>Ikat Dupatta</td>
-            <td>₹700</td>
-        </tr>
+            <tr>
+                <td>Banarasi Silk Saree</td>
+                <td>Saree</td>
+                <td>₹2,499</td>
+            </tr>
+
+            <tr>
+                <td>Cotton Kurti</td>
+                <td>Clothing</td>
+                <td>₹799</td>
+            </tr>
+
+            <tr>
+                <td>Anarkali Dress</td>
+                <td>Clothing</td>
+                <td>₹1,899</td>
+            </tr>
+
+            <tr>
+                <td>Kalamkari Dupatta</td>
+                <td>Accessories</td>
+                <td>₹699</td>
+            </tr>
+
+        </tbody>
+
     </table>
+
+    <p class="note">
+        Note: These are sample prices for the student project.
+    </p>
+
 </section>
 
-<!-- FIND US / WATCH US -->
-<section id="location">
-    <h2>Find Us</h2>
 
-    <p>Explore Indian handloom traditions.</p>
+<!-- FIND US SECTION -->
+<section class="section" id="find-us">
+
+    <h2>Inspired by India</h2>
+
+    <p>
+        Our inspiration comes from India's beautiful textile traditions.
+    </p>
 
     <iframe
-        src="https://www.google.com/maps?q=India&output=embed"
-        title="Map of India">
+        title="Map showing India"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=68.1%2C6.5%2C97.4%2C35.7&layer=mapnik"
+        width="100%"
+        height="350">
     </iframe>
+
 </section>
 
+
 <!-- CONTACT SECTION -->
-<section id="contact">
+<section class="section" id="contact">
+
     <h2>Contact Us</h2>
+
+    <p>Have a question about our collections? Send us an enquiry.</p>
 
     <form id="contactForm">
 
-        <input type="text" id="name"
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name"
                placeholder="Enter your name" required>
 
-        <input type="email" id="email"
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email"
                placeholder="Enter your email" required>
 
-        <textarea id="message"
-                  placeholder="Enter your message"
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message"
+                  placeholder="Write your message"
                   required></textarea>
 
-        <button type="submit">Submit</button>
+        <button type="submit" class="button">
+            Send Enquiry
+        </button>
 
-        <p id="result"></p>
+        <p id="formMessage"></p>
 
     </form>
 
     <p>
-        Follow us:
-        <a href="https://www.instagram.com/"
-           target="_blank" class="external">Instagram</a>
+        Email:
+        <a href="mailto:hello@vastrika.example">
+            hello@vastrika.example
+        </a>
     </p>
+
+    <p>
+        Instagram:
+        <a href="https://www.instagram.com/"
+           class="external-link"
+           target="_blank" rel="noopener">
+            Visit Instagram
+        </a>
+    </p>
+
 </section>
 
 </main>
 
+
 <!-- FOOTER -->
 <footer>
-    <p>Copyright © <span id="year"></span> VASTRIKA</p>
 
-    <a href="#home">Back to Top</a>
+    <h2>Vastrika</h2>
+
+    <p>Where Tradition Meets Elegance.</p>
+
+    <p>
+        © <span id="year"></span> Vastrika.
+        All Rights Reserved.
+    </p>
+
+    <a href="#top">Back to Top ↑</a>
+
 </footer>
 
-<button id="topButton">Top</button>
+<button id="backTop" type="button">↑</button>
 
 </body>
 </html>
