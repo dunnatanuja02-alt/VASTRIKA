@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VASTRIKA</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>VASTRIKA</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <p>Cart: <span id="cart">0</span></p>
+
+    <button id="themeButton">Change Theme</button>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section id="home">
+    <h3 id="greeting"></h3>
+
+    <h1>VASTRIKA</h1>
+
+    <h2>Where Tradition Meets Elegance</h2>
+
+    <p>Discover the beauty of Indian handloom clothing.</p>
+
+    <a href="#products">Explore Collection</a>
+
+    <br><br>
+
+    <img src="images/WhatsApp Image 2026-12-09 at 3.12.44 AM.jpeg"
+         alt="Traditional handloom clothing">
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>About Us</h2>
+
+    <p>
+        VASTRIKA is an Indian handloom clothing brand.
+        We offer traditional sarees, kurtis and regional
+        textile collections.
+    </p>
+
+    <h3>Why Choose VASTRIKA?</h3>
+
+    <ul>
+        <li>Traditional designs</li>
+        <li>Handloom fabrics</li>
+        <li>Beautiful patterns</li>
+        <li>Support local artisans</li>
+    </ul>
+
+    <h3>How to Order?</h3>
+
+    <ol>
+        <li>Select your product.</li>
+        <li>Contact us.</li>
+        <li>Confirm your order.</li>
+    </ol>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section id="products">
+    <h2>Our Products</h2>
+
+    <div id="productList"></div>
+</section>
+
+<!-- PRICING SECTION -->
+<section id="pricing">
+    <h2>Price List</h2>
+
+    <table>
+        <caption>Our Product Prices</caption>
+
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>Handloom Saree</td>
+            <td>₹2500</td>
+        </tr>
+
+        <tr>
+            <td>Cotton Kurti</td>
+            <td>₹900</td>
+        </tr>
+
+        <tr>
+            <td>Ikat Dupatta</td>
+            <td>₹700</td>
+        </tr>
+    </table>
+</section>
+
+<!-- FIND US / WATCH US -->
+<section id="location">
+    <h2>Find Us</h2>
+
+    <p>Explore Indian handloom traditions.</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=India&output=embed"
+        title="Map of India">
+    </iframe>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <textarea id="message"
+                  placeholder="Enter your message"
+                  required></textarea>
+
+        <button type="submit">Submit</button>
+
+        <p id="result"></p>
+
+    </form>
+
+    <p>
+        Follow us:
+        <a href="https://www.instagram.com/"
+           target="_blank" class="external">Instagram</a>
+    </p>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>Copyright © <span id="year"></span> VASTRIKA</p>
+
+    <a href="#home">Back to Top</a>
+</footer>
+
+<button id="topButton">Top</button>
+
+</body>
+</html>
