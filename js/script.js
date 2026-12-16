@@ -387,3 +387,27 @@ music.addEventListener("play", function () {
 music.addEventListener("pause", function () {
     musicButton.textContent = "Music On";
 });
+
+// PROMPT INTERACTION
+
+const visitorButton = document.getElementById("visitorButton");
+const visitorMessage = document.getElementById("visitorMessage");
+
+visitorButton.addEventListener("click", function () {
+
+    let choice = prompt("Which collection do you like? Sarees, Kurtis, Anarkali or Dupattas?");
+
+    if (choice === null) {
+        visitorMessage.textContent = "You cancelled your response.";
+    }
+
+    else if (choice.trim() === "") {
+        visitorMessage.textContent = "Please enter your favourite collection.";
+    }
+
+    else {
+        visitorMessage.textContent =
+            "Thank you! We are happy that you love " + choice + "!";
+    }
+
+});

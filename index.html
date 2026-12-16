@@ -14,9 +14,27 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap"
           rel="stylesheet">
 
+     <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
     <link rel="stylesheet" href="css/style.css">
 
     <script src="js/script.js" defer></script>
+
+    <!-- INTERNAL CSS EXAMPLE -->
+
+    <style>
+        .lab-note {
+            background-color: #FFFAF2;
+            color: #722F37;
+            padding: 15px;
+            border: 2px solid #C5A46D;
+            border-radius: 8px;
+            text-align: center;
+            margin: 20px;
+        }
+    </style>
+
 </head>
 
 <body id="top">
@@ -39,9 +57,10 @@
         </div>
 
         <div class="nav-actions">
-            <span class="cart-pill">
-                Cart (<span id="cartCount">0</span>)
-            </span>
+            <button id="cartButton">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cartCount">0</span>
+            </button>
 
             <button id="themeToggle" type="button">☾</button>
 
@@ -101,6 +120,46 @@
         <li>Appreciation for traditional craftsmanship</li>
         <li>Beautiful styles with a modern touch</li>
     </ul>
+    <div class="visitor-section">
+        <h3> Tell us Your Favorite Collection </h3>
+        <p>
+            We would love to know what you like!
+        </p>
+        <button id="visitorButton" class="button">
+               Share Your Choice
+        </button>
+        <p id="VisitorMessege"></p>
+
+    </div>
+
+<!-- INLINE JAVASCRIPT EXAMPLE -->
+
+    <button class="button" type="button"
+        onclick="alert('Welcome to VASTRIKA!')">
+        Welcome Message
+    </button>
+
+
+
+    <button class="button" type="button"
+        onclick="showBrandMessage()">
+        Know More
+    </button>
+
+    <p id="brandMessage"></p>
+    
+    <!-- INLINE CSS EXAMPLE -->
+
+    <p style="color: #722F37; font-weight: bold; text-align: center;">
+        VASTRIKA – Where Tradition Meets Elegance
+    </p>
+
+
+    <p class="lab-note">
+        Our collections celebrate the beauty of Indian handloom traditions.
+    </p>
+
+
 
    
 
@@ -303,6 +362,26 @@
 </section>
 
 
+<section class="section youtube-section" id="youtube">
+
+    <h2>Explore Indian Handloom Traditions</h2>
+
+    <p>Discover the beauty of traditional Indian textiles.</p>
+
+  <iframe
+    width="700"
+    height="400"
+    src="https://www.youtube.com/watch?v=Fine-0xEPrE"
+    title="Indian Handloom Traditions"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+    loading="lazy">
+</iframe>
+
+</section>
+
+
 </main>
 
 
@@ -323,6 +402,15 @@
 </footer>
 
 <button id="backTop" type="button">↑</button>
+
+<!-- INTERNAL JAVASCRIPT EXAMPLE -->
+
+<script>
+    function showBrandMessage() {
+        document.getElementById("brandMessage").textContent =
+            "Thank you for exploring our traditional collections!";
+    }
+</script>
 
 </body>
 </html>
