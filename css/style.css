@@ -481,3 +481,37 @@ footer a {
         height:30px;
     }
 }
+
+.music-section {
+    text-align:center;
+    background-color:var(--surface);
+}
+.music-section p {
+    margin:15px 0;
+}
+.music-section audio {
+    width:80%;
+    max-width:400px;
+    margin-top:15px;
+}
+#musicButton{
+    margin-top:10px;
+}
+
+/* HANDLOOM VIDEO SECTION */
+
+.video-section {
+    text-align: center;
+    background-color: var(--background);
+}
+
+.video-section p {
+    margin: 15px 0 25px;
+}
+
+.video-section video {
+    width: 80%;
+    max-width: 700px;
+    border: 5px solid var(--accent);
+    border-radius: 12px;
+}

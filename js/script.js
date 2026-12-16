@@ -6,7 +6,7 @@ const products = [
         category: "kurtis",
         price: 1499,
         description: "Elegant traditional kurta set.",
-        image: "images/dark pink kurti set.webp"
+        image: "asserts/images/dark pink kurti set.webp"
     },
 
     {
@@ -14,7 +14,7 @@ const products = [
         category: "Sarees",
         price: 2499,
         description: "Elegant traditional silk saree.",
-        image: "images/banaras saree.webp"
+        image: "asserts/images/banaras saree.webp"
     },
 
 
@@ -23,21 +23,21 @@ const products = [
         category: "Kurtis",
         price: 799,
         description: "Comfortable everyday ethnic wear.",
-        image: "images/peach kurti set.webp"
+        image: "asserts/images/peach kurti set.webp"
     },
      {
         name: "pure Silk Saree",
         category: "Sarees",
         price: 2499,
         description: "Elegant traditional silk saree.",
-        image: "images/gold saree.webp"
+        image: "asserts/images/gold saree.webp"
     },
     {
         name: "Kalamkari Dupatta",
         category: "Dupattas",
         price: 499,
         description: "Traditional art-inspired textile.",
-        image: "images/pink gold dupatta.webp"
+        image: "asserts/images/pink gold dupatta.webp"
     },
 
 
@@ -46,7 +46,7 @@ const products = [
         category:"Anarkali",
         price: 1899,
         description: "Beautiful outfit for special occasions.",
-        image: "images/pink anarkali.webp"
+        image: "asserts/images/pink anarkali.webp"
     },
 
     {
@@ -54,14 +54,14 @@ const products = [
         category: "Dupattas",
         price: 699,
         description: "Traditional art-inspired textile.",
-        image: "images/pink dupatta.webp"
+        image: "asserts/images/pink dupatta.webp"
     },
      {
         name: "Anarkali Dress",
         category:"Anarkali",
         price: 899,
         description: "Beautiful outfit for special occasions.",
-        image: "images/dark blue anarkli.webp"
+        image: "asserts/images/dark blue anarkli.webp"
     },
 
     {
@@ -69,7 +69,7 @@ const products = [
         category: "Sarees",
         price: 999,
         description: "Beautiful handloom-inspired saree.",
-        image: "images/saree.webp"
+        image: "asserts/images/saree.webp"
     },
 
     {
@@ -77,14 +77,14 @@ const products = [
         category: "kurtis",
         price: 499,
         description: "Elegant traditional kurta set.",
-        image: "images/kurti 1.webp"
+        image: "asserts/images/kurti 1.webp"
     },
     {
         name: "Anarkali Dress",
         category:"Anarkali",
         price: 999,
         description: "Beautiful outfit for special occasions.",
-        image: "images/maroon anarkali.webp"
+        image: "asserts/images/maroon anarkali.webp"
     },
 
     {
@@ -92,14 +92,14 @@ const products = [
         category: "Dupattas",
         price: 799,
         description: "Traditional art-inspired textile.",
-        image: "images/orange dupatta.webp"
+        image: "asserts/images/orange dupatta.webp"
     },
     {
         name: "pure katan Saree",
         category: "Sarees",
         price: 1499,
         description: "Elegant traditional katan saree.",
-        image: "images/pink katan saree.webp"
+        image: "asserts/images/pink katan saree.webp"
     },
 
 ];
@@ -355,4 +355,35 @@ window.addEventListener("load", () => {
         alert("Welcome to Vastrika — Where Tradition Meets Elegance!");
     }, 500);
 
+});
+
+// BACKGROUND MUSIC
+
+const music = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+
+musicButton.addEventListener("click", function () {
+
+    if (music.paused) {
+
+        music.play();
+        musicButton.textContent = "Music Off";
+
+    } else {
+
+        music.pause();
+        musicButton.textContent = "Music On";
+
+    }
+
+});
+
+// Update button when audio controls are used
+
+music.addEventListener("play", function () {
+    musicButton.textContent = "Music Off";
+});
+
+music.addEventListener("pause", function () {
+    musicButton.textContent = "Music On";
 });
