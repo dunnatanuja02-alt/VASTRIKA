@@ -1,29 +1,52 @@
 // PRODUCT ARRAY
 
 const products = [
+      {
+        name: "Classic Kurta Set",
+        category: "kurtis",
+        price: 1499,
+        description: "Elegant traditional kurta set.",
+        image: "images/dark pink kurti set.webp"
+    },
 
     {
         name: "Banarasi Silk Saree",
         category: "Sarees",
         price: 2499,
         description: "Elegant traditional silk saree.",
-        image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80"
+        image: "images/banaras saree.webp"
     },
 
+
     {
-        name: "Cotton Kurti",
+        name: "Cotton Kurti set",
         category: "Kurtis",
         price: 799,
         description: "Comfortable everyday ethnic wear.",
-        image: "https://images.unsplash.com/photo-1583391733956-6c78276477e3?auto=format&fit=crop&w=800&q=80"
+        image: "images/peach kurti set.webp"
     },
+     {
+        name: "pure Silk Saree",
+        category: "Sarees",
+        price: 2499,
+        description: "Elegant traditional silk saree.",
+        image: "images/gold saree.webp"
+    },
+    {
+        name: "Kalamkari Dupatta",
+        category: "Dupattas",
+        price: 499,
+        description: "Traditional art-inspired textile.",
+        image: "images/pink gold dupatta.webp"
+    },
+
 
     {
         name: "Anarkali Dress",
         category:"Anarkali",
         price: 1899,
         description: "Beautiful outfit for special occasions.",
-        image: "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80"
+        image: "images/pink anarkali.webp"
     },
 
     {
@@ -31,24 +54,53 @@ const products = [
         category: "Dupattas",
         price: 699,
         description: "Traditional art-inspired textile.",
-        image: "https://images.unsplash.com/photo-1606293926075-69a00dbcad36?auto=format&fit=crop&w=800&q=80"
+        image: "images/pink dupatta.webp"
+    },
+     {
+        name: "Anarkali Dress",
+        category:"Anarkali",
+        price: 899,
+        description: "Beautiful outfit for special occasions.",
+        image: "images/dark blue anarkli.webp"
     },
 
     {
         name: "Ikat Saree",
         category: "Sarees",
-        price: 1999,
+        price: 999,
         description: "Beautiful handloom-inspired saree.",
-        image: "https://images.unsplash.com/photo-1610189012906-4c9f3a2b7d3d?auto=format&fit=crop&w=800&q=80"
+        image: "images/saree.webp"
     },
 
     {
         name: "Classic Kurta Set",
-        category: "Clothing",
-        price: 1499,
+        category: "kurtis",
+        price: 499,
         description: "Elegant traditional kurta set.",
-        image: "https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=800&q=80"
-    }
+        image: "images/kurti 1.webp"
+    },
+    {
+        name: "Anarkali Dress",
+        category:"Anarkali",
+        price: 999,
+        description: "Beautiful outfit for special occasions.",
+        image: "images/maroon anarkali.webp"
+    },
+
+    {
+        name: "pattu Dupatta",
+        category: "Dupattas",
+        price: 799,
+        description: "Traditional art-inspired textile.",
+        image: "images/orange dupatta.webp"
+    },
+    {
+        name: "pure katan Saree",
+        category: "Sarees",
+        price: 1499,
+        description: "Elegant traditional katan saree.",
+        image: "images/pink katan saree.webp"
+    },
 
 ];
 
