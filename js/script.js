@@ -12,7 +12,7 @@ const products = [
 
     {
         name: "Cotton Kurti",
-        category: "Clothing",
+        category: "Kurtis",
         price: 799,
         description: "Comfortable everyday ethnic wear.",
         image: "https://images.unsplash.com/photo-1583391733956-6c78276477e3?auto=format&fit=crop&w=800&q=80"
@@ -20,7 +20,7 @@ const products = [
 
     {
         name: "Anarkali Dress",
-        category: "Clothing",
+        category:"Anarkali",
         price: 1899,
         description: "Beautiful outfit for special occasions.",
         image: "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80"
@@ -28,7 +28,7 @@ const products = [
 
     {
         name: "Kalamkari Dupatta",
-        category: "Accessories",
+        category: "Dupattas",
         price: 699,
         description: "Traditional art-inspired textile.",
         image: "https://images.unsplash.com/photo-1606293926075-69a00dbcad36?auto=format&fit=crop&w=800&q=80"
@@ -187,6 +187,8 @@ themeToggle.addEventListener("click", () => {
     themeToggle.textContent = darkMode ? "☀" : "☾";
 
 });
+
+
 
 
 // FORM VALIDATION

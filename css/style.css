@@ -71,22 +71,36 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
+    padding:7px;
 }
 
 .navbar {
-    min-height: 75px;
-    padding: 15px 7%;
+    min-height: 45px;
+    padding: 8px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     color: var(--primary);
     font-family: "Playfair Display", serif;
     font-size: 30px;
     font-weight: bold;
     text-decoration: none;
+}
+
+.logo img{
+    width:180px;
+    height:75px;
+    object-fit:contain;
+    
+   
+
+    
 }
 
 .nav-links {
@@ -211,13 +225,16 @@ header {
 }
 
 .filters {
+    display: flex;
+    justify-content: center;
+    gap:15px;
     text-align: center;
     margin: 25px 0;
 }
 
 .filter-btn {
-    padding: 9px 18px;
-    margin: 5px;
+    padding: 10px 20px;
+    border-radius: 20px;
     border: 1px solid var(--primary);
     background: transparent;
     color: var(--primary);
@@ -457,5 +474,10 @@ footer a {
 
     th, td {
         padding: 9px;
+    }
+
+    .logo img{
+        width:90px;
+        height:30px;
     }
 }
